@@ -1,3 +1,9 @@
+"""
+Utility script for building the WML handlers.
+
+Builds the Python files from DTD definitions.
+"""
+
 import keyword
 from pathlib import Path
 
