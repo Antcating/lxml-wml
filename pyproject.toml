@@ -1,7 +1,7 @@
 [project]
 name = "lxml-wml"
 version = "1.0.0"
-description = "Extension functions for lxml specifically for creating and parsing WML 1.x files."
+description = "Extension functions for lxml specifically for creating WML 1.x files."
 readme = "README.md"
 authors = [
     { name = "Antcating"}
