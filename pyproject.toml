@@ -1,0 +1,19 @@
+[project]
+name = "lxml-wml"
+version = "0.1.0"
+description = "Extension functions for lxml specifically for creating and parsing WML 1.x files."
+readme = "README.md"
+authors = [
+    { name = "Antcating"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "lxml>=6.2.1",
+]
+
+[project.scripts]
+lxml-wml = "lxml_wml:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
