@@ -8,6 +8,16 @@ The library provides element-building functions automatically generated from WML
 
 It currently supports WML 1.1 and WML 1.3 and can be extended to support proprietary WML extensions.
 
+## Install
+
+Install the package using pip:
+
+```bash
+pip install lxml-wml
+```
+
+You can also build it from source. The build system is using `uv build`, so to build it, clone the package and work with it using `uv`.
+
 ## Example
 
 Python code:
